@@ -1,6 +1,7 @@
 # logboil
 
 [![CI](https://github.com/prawalpokharel/logboil/actions/workflows/ci.yml/badge.svg)](https://github.com/prawalpokharel/logboil/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/logboil.svg)](https://pypi.org/project/logboil/)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://github.com/prawalpokharel/logboil/blob/main/pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/prawalpokharel/logboil/blob/main/LICENSE)
 
@@ -36,28 +37,20 @@ logboil is one command. It uses only the Python standard library, needs no confi
 
 ## Install
 
-logboil is not on PyPI yet. Install it from GitHub:
-
 ```bash
-pip install git+https://github.com/prawalpokharel/logboil.git
+pip install logboil
 ```
 
 Or keep it out of your project environment with pipx:
 
 ```bash
-pipx install git+https://github.com/prawalpokharel/logboil.git
+pipx install logboil
 ```
 
 Or run it once without installing, using uv:
 
 ```bash
-uvx --from git+https://github.com/prawalpokharel/logboil.git logboil app.log
-```
-
-From a checkout of this repository:
-
-```bash
-pip install .
+uvx logboil app.log
 ```
 
 Python 3.9 or newer. No other dependencies.

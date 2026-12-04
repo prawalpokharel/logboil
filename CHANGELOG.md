@@ -4,7 +4,9 @@ All notable changes to logboil are recorded here. The format follows [Keep a Cha
 
 ## [Unreleased]
 
-Version 0.1.0 has not been released yet. It will contain:
+## [0.1.0] - 2026-12-04
+
+First release.
 
 ### Added
 
@@ -18,3 +20,6 @@ Version 0.1.0 has not been released yet. It will contain:
 - Output formats: default text with examples and line numbers, `--compact`, and `--json`.
 - Gzip and UTF-16 input recognised by content, from files and from stdin.
 - `PatternMiner` Python API.
+
+[Unreleased]: https://github.com/prawalpokharel/logboil/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/prawalpokharel/logboil/releases/tag/v0.1.0
