@@ -1,0 +1,64 @@
+2026-12-01T09:00:00.668Z INFO  [orders] created order 88105 for customer 63 total=139.64
+2026-12-01T09:00:01.006Z DEBUG [cache] hit key=session:663f1c97-5cab-4382-8ff5-2369ff5e9ff0 ttl=1765s
+2026-12-01T09:00:01.270Z INFO  [http] GET /api/users/2296 200 14ms request_id=ad3c2d6d
+2026-12-01T09:00:02.146Z DEBUG [cache] miss key=session:10435a10-6280-461b-8988-77d2ff01cf99
+2026-12-01T09:00:02.491Z INFO  [http] POST /api/orders 201 83ms request_id=faf30553
+2026-12-01T09:00:03.743Z INFO  [auth] user alice logged in from 10.0.3.138
+2026-12-01T09:00:04.430Z INFO  [orders] created order 88103 for customer 5583 total=62.37
+2026-12-01T09:00:05.200Z INFO  [http] GET /api/users/5935 200 20ms request_id=b45ed1f1
+2026-12-01T09:00:06.394Z INFO  [http] POST /api/orders 201 77ms request_id=b3aa7eff
+2026-12-01T09:00:07.032Z WARN  [db] slow query took 2391ms: SELECT * FROM orders WHERE customer_id = 4899
+2026-12-01T09:00:08.336Z INFO  [http] POST /api/orders 201 119ms request_id=aefcfad9
+2026-12-01T09:00:08.806Z INFO  [http] POST /api/orders 201 98ms request_id=a28defe3
+2026-12-01T09:00:10.175Z DEBUG [cache] hit key=session:89fa6a68-4343-4bf3-895a-e5d76dadd6c7 ttl=1774s
+2026-12-01T09:00:11.555Z DEBUG [cache] hit key=session:448aaa9e-10f1-4360-8e9c-9132f16287e4 ttl=1791s
+2026-12-01T09:00:12.723Z DEBUG [cache] hit key=session:7e570ddf-1745-4c17-80c0-1c11dc713d96 ttl=1719s
+2026-12-01T09:00:13.420Z INFO  [http] POST /api/orders 201 73ms request_id=ab9099a5
+2026-12-01T09:00:14.588Z INFO  [http] GET /api/users/5645 200 24ms request_id=ee9ff57f
+2026-12-01T09:00:15.621Z INFO  [http] GET /api/users/2557 200 21ms request_id=f50bea63
+2026-12-01T09:00:16.210Z INFO  [payments] payment 5103 authorized
+2026-12-01T09:00:16.603Z INFO  [payments] payment 5102 authorized
+2026-12-01T09:00:17.001Z INFO  [http] GET /api/users/1664 200 32ms request_id=e7294739
+2026-12-01T09:00:18.083Z INFO  [http] POST /api/orders 201 101ms request_id=b2476f57
+2026-12-01T09:00:19.008Z INFO  [http] GET /api/users/8289 200 9ms request_id=afadc1a7
+2026-12-01T09:00:20.075Z INFO  [http] GET /api/users/6234 200 14ms request_id=fbe6128f
+2026-12-01T09:00:21.116Z DEBUG [cache] hit key=session:757750a9-2493-443c-823b-beb73f22faf8 ttl=1771s
+2026-12-01T09:00:22.272Z INFO  [http] GET /api/users/2055 200 32ms request_id=b42c3fe9
+2026-12-01T09:00:22.582Z INFO  [orders] created order 88104 for customer 7133 total=85.58
+2026-12-01T09:00:22.983Z INFO  [auth] user frank logged in from 10.0.6.217
+2026-12-01T09:00:23.307Z INFO  [http] GET /api/users/9054 200 26ms request_id=f453dd33
+2026-12-01T09:00:24.331Z INFO  [orders] created order 88100 for customer 8679 total=133.70
+2026-12-01T09:00:25.225Z INFO  [http] GET /api/users/1317 200 22ms request_id=fdd1dfb3
+2026-12-01T09:00:25.648Z WARN  [db] slow query took 2280ms: SELECT * FROM orders WHERE customer_id = 2937
+2026-12-01T09:00:26.357Z INFO  [http] GET /api/users/7369 200 25ms request_id=ef36d58b
+2026-12-01T09:00:26.949Z INFO  [http] GET /api/users/6922 200 10ms request_id=a7a0ca6f
+2026-12-01T09:00:27.538Z DEBUG [cache] miss key=session:a0a04dc4-28f4-4cac-8ae3-98ae6c12ace8
+2026-12-01T09:00:28.836Z INFO  [auth] user heidi logged in from 10.0.1.208
+2026-12-01T09:00:29.954Z INFO  [http] GET /api/users/1545 200 21ms request_id=bb8faa19
+2026-12-01T09:00:30.441Z INFO  [auth] user grace logged in from 10.0.1.60
+2026-12-01T09:00:31.505Z WARN  [db] slow query took 2019ms: SELECT * FROM orders WHERE customer_id = 1753
+2026-12-01T09:00:32.080Z INFO  [http] GET /api/users/8945 200 13ms request_id=b72a8469
+2026-12-01T09:00:32.850Z INFO  [http] GET /api/users/721 200 37ms request_id=a9463e85
+2026-12-01T09:00:33.997Z INFO  [http] GET /api/users/1149 200 10ms request_id=a9488d99
+2026-12-01T09:00:34.708Z INFO  [payments] payment 5101 authorized
+2026-12-01T09:00:35.062Z INFO  [http] GET /api/users/3267 200 34ms request_id=b86ecbe1
+2026-12-01T09:00:36.169Z ERROR [payments] provider timeout after 30000ms for order 88104 (attempt 3)
+2026-12-01T09:00:37.496Z INFO  [http] POST /api/payments 502 30004ms request_id=b8e4a6c1
+2026-12-01T09:00:37.896Z INFO  [payments] payment 5199 declined
+2026-12-01T09:00:38.199Z INFO  [http] GET /api/users/4516 200 23ms request_id=b92456df
+2026-12-01T09:00:39.506Z INFO  [auth] user bob logged in from 10.0.4.43
+2026-12-01T09:00:39.736Z INFO  [http] GET /api/users/3743 200 26ms request_id=fc377a4d
+2026-12-01T09:00:40.127Z INFO  [payments] payment 5104 authorized
+2026-12-01T09:00:40.811Z INFO  [http] GET /api/users/1834 200 9ms request_id=bdd640fb
+2026-12-01T09:00:41.351Z INFO  [auth] user dave logged in from 10.0.5.238
+2026-12-01T09:00:42.383Z INFO  [orders] created order 88102 for customer 8807 total=141.98
+2026-12-01T09:00:43.577Z INFO  [auth] user erin logged in from 10.0.4.177
+2026-12-01T09:00:44.762Z INFO  [http] GET /api/users/6934 200 29ms request_id=e7229389
+2026-12-01T09:00:45.399Z INFO  [orders] created order 88101 for customer 198 total=63.87
+2026-12-01T09:00:46.420Z INFO  [http] GET /api/users/7438 200 31ms request_id=a9a3b2e9
+2026-12-01T09:00:46.740Z INFO  [http] GET /api/users/116 200 18ms request_id=b2b9437b
+2026-12-01T09:00:47.277Z INFO  [http] GET /api/users/5524 200 14ms request_id=b7be3111
+2026-12-01T09:00:48.253Z INFO  [auth] user ivan logged in from 10.0.6.104
+2026-12-01T09:00:48.457Z INFO  [auth] user carol logged in from 10.0.8.99
+2026-12-01T09:00:49.456Z DEBUG [cache] hit key=session:508ebad7-366e-4a7c-87fc-e27a654821d0 ttl=1782s
+2026-12-01T09:00:50.199Z INFO  [payments] payment 5100 authorized
