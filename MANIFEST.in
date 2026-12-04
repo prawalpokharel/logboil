@@ -1,3 +1,4 @@
 include CONTRIBUTING.md
 include CHANGELOG.md
 include examples/sample.log
+include CODE_OF_CONDUCT.md

@@ -70,6 +70,20 @@ The suite runs in about ten seconds. Add `-s` to see the timing of the 100,000-l
 - **Recognised status and exit codes are never merged.** `500` versus `200` is usually what the reader is looking for.
 - **When unsure, keep patterns apart.** Two rows that could have been one cost the reader a second. One row that hides a distinct error costs them the answer.
 
+## Releasing (maintainers)
+
+Releases go to PyPI from GitHub Actions, using PyPI's trusted publishing, so no token is stored.
+
+1. Set the new version in `pyproject.toml` and in `src/logboil/__init__.py`.
+2. In `CHANGELOG.md`, move the entries under "Unreleased" to a heading for the version.
+3. Commit, then tag and push: `git tag v0.2.0 && git push origin main v0.2.0`.
+
+The "Publish to PyPI" workflow checks that the tag matches the version, runs the tests, builds the package and uploads it.
+
+## Conduct
+
+Everyone taking part is expected to follow the [code of conduct](https://github.com/prawalpokharel/logboil/blob/main/CODE_OF_CONDUCT.md).
+
 ## Reporting a bug
 
 Include the command you ran, a few input lines that reproduce it, the output, and your Python version (`python3 --version`) and logboil version (`logboil --version`). Remove anything private from the log lines first; replacing real values with made-up ones of the same shape is fine.
